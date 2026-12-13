@@ -6,8 +6,8 @@ AI Mini Project #2. Topic area: Research and Analysis, recent trends in AI (AI a
 
 | File | Content |
 |---|---|
-| [AI_Agents_Presentation.pptx](AI_Agents_Presentation.pptx) | Slides for a 5-minute presentation |
-| [AI_Agents_Report.docx](AI_Agents_Report.docx) | Written report |
+| [AI_Agents_Presentation.pptx](AI_Agents_Presentation.pptx) | Slides for a 5-minute presentation ([PDF copy](AI_Agents_Presentation.pdf)) |
+| [AI_Agents_Report.docx](AI_Agents_Report.docx) | Written report ([PDF copy](AI_Agents_Report.pdf)) |
 | [analysis.py](analysis.py) | Regression on METR Time Horizon 1.1 data (Python standard library only) |
 
 ## Team
